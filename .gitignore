@@ -1,0 +1,38 @@
+# Ignores for Visual Studio Solution
+###################################
+
+# Project Files and folders
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[Aa]utomaticBackup/
+*.user
+*.suo
+*.sln.docstates
+*.sln.ide
+*.vssscc
+*.vspscc
+*.bak
+*.resharper
+
+# Visual Studio Code & Settings
+.vscode/
+.vs/
+
+# NuGet packages
+packages/
+*.nupkg
+*.snk
+
+# Build results
+[Tt]humbs.db
+_ReSharper.*/
+[Tt]emp/
+
+# Other folders
+[Pp]ublish/
+[Ww]eb.config.transform
+[Ww]eb.Debug.config
+[Ww]eb.Release.config
+[Tt]est[Rr]esults/
